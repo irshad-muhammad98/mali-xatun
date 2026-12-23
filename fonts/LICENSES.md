@@ -1,0 +1,3 @@
+- `vazirmatn-*.woff2`: Vazirmatn, SIL Open Font License 1.1 (`OFL-Vazirmatn.txt`)
+- `marhey-*.woff2`: Marhey, SIL Open Font License 1.1 (`OFL-Marhey.txt`)
+- `js/icons.js`: Lucide icons (ISC License, https://lucide.dev/license) and two logos from Simple Icons (CC0 1.0)

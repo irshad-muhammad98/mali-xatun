@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "ماڵی خاتوون",
+  "short_name": "ماڵی خاتوون",
+  "description": "دەفتەری خواردن و شیرینی، ژمێرەری بڕەکان، لیستی بازاڕ و ڕێکخستنی ماڵ",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf5ea",
+  "theme_color": "#f3d9d3",
+  "categories": ["food", "lifestyle", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "لیستی بازاڕ", "url": "./#shop" },
+    { "name": "خواردنی هەفتە", "url": "./#plan" },
+    { "name": "خواردنی نوێ", "url": "./#edit-new" }
+  ]
+}
